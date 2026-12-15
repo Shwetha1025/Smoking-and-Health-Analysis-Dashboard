@@ -44,3 +44,10 @@ Key Features
 Disclaimer
 
 This dashboard is intended for educational and exploratory data analysis. It is not a medical diagnostic tool.
+## Dashboard Preview
+
+![Smoking and Health Analysis Dashboard](Dashboard_Preview.png)
+
+## Project File
+
+Download the Power BI `.pbix` file from this repository.
